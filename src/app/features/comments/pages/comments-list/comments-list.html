@@ -1,0 +1,23 @@
+<section class="app-content">
+  <div class="app-status" *ngIf="loading">
+    <span>Cargando comentarios...</span>
+  </div>
+
+  <div class="app-status error" *ngIf="!loading && error">
+    <span>{{ error }}</span>
+  </div>
+
+  <div *ngIf="!loading && !error">
+    <div class="comments-list" *ngIf="comments.length; else noComments">
+      <div class="list-wrapper">
+        <app-comments
+          *ngFor="let comment of comments"
+          [comments]="comment">
+        </app-comments>
+      </div>
+    </div>
+    <ng-template #noComments>
+      <div class="empty-message">No hay comentarios disponibles.</div>
+    </ng-template>
+  </div>
+</section>

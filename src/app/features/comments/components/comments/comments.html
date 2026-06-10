@@ -1,0 +1,12 @@
+<div class="comment" *ngIf="comments">
+  <div class="comment-header">
+    <div class="comment-avatar">
+      {{ comments.name.charAt(0).toUpperCase() }}
+    </div>
+    <div class="comment-meta">
+      <span class="comment-name">{{ comments.name }}</span>
+      <span class="comment-email">{{ comments.email }}</span>
+    </div>
+  </div>
+  <p class="comment-body">{{ comments.body }}</p>
+</div>

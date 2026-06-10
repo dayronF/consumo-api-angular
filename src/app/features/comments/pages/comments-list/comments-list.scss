@@ -1,0 +1,22 @@
+.comments-list {
+  max-width: 720px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+ 
+
+  .list-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #1a1a1a;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid #e0e0e0;
+    
+  }
+
+  .list-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+}
